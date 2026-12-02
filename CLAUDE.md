@@ -16,7 +16,10 @@ Presque toujours une seule chose : **ajouter les images d'une newsletter ou d'un
 3. Vérifier : `python3 check_assets.py` après `git add <le dossier>`.
 4. Ouvrir une **pull request**. Le contrôle « Contrôle des assets » doit être vert.
    Netlify ajoute une URL d'aperçu où regarder les images.
-5. Après fusion, l'adresse d'une image est
+5. **Fusionner soi-même** (bouton « Merge » de la PR) : aucune relecture n'est requise.
+   Relire d'abord la liste des fichiers de la PR avec la personne : une fois fusionnées, les
+   images sont publiques et définitives.
+6. Après fusion, l'adresse d'une image est
    `https://cdn.mission-neptune.com/photos/newsletter/<campagne>/<fichier>`.
 
 ## Règles
