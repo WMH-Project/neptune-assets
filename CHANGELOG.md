@@ -2,6 +2,16 @@
 
 Tous les changements notables de ce repo sont documentés ici. Format inspiré de [Keep a Changelog](https://keepachangelog.com/), versioning [SemVer](https://semver.org/).
 
+## [v1.4.38] — 2026-12-18
+
+### Ajouts — 3 nouveaux Mission Partners
+
+Fournis par l’équipe Mission Neptune le 18/12/2026. Ajoutés au mur Mission Partners du site.
+
+- `logos/partners/knowledge/dosi-project.png` — DOSI (Deep-Ocean Stewardship Initiative), rendu depuis `DOSI_logo.svg`, aplati sur blanc, recadré, 1000×435 (~32 Ko). Site : https://www.dosi-project.org/.
+- `logos/partners/knowledge/institut-oceanographique-paul-ricard.png` — Institut Océanographique Paul Ricard, depuis `images.jpg` (596×335, seule version fournie, basse définition), recadré au contenu, 575×99. Site : https://www.institut-paul-ricard.org/.
+- `logos/partners/knowledge/la-saison-bleue.png` — La Saison Bleue, depuis `logo_lasaisonbleue.png` (328×328), recadré au contenu, 272×229. Site : https://lasaisonbleue.com/.
+
 ## [v1.4.22] — 2026-10-09
 
 ### Allègement — limite jsDelivr (50 Mo par tag)
