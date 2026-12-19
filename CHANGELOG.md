@@ -2,6 +2,12 @@
 
 Tous les changements notables de ce repo sont documentés ici. Format inspiré de [Keep a Changelog](https://keepachangelog.com/), versioning [SemVer](https://semver.org/).
 
+## [v1.4.44] — 2026-12-19
+
+### Ajout — RandomGood Foundation, co-lead de Convoy 133
+
+- `logos/partners/summit/randomgood-foundation.png` — RandomGood Foundation, logo officiel avec la mention « Foundation », fond transparent, recadré, 998×381 (~52 Ko). Source : `rg-foundation-officiel-fond-clair.png` (DA, 19/12). Orthographe d'après https://randomgood.com. Pour le bloc « Lead organisation » de `/the-summit/convoy`.
+
 ## [v1.4.39] — 2026-12-19
 
 ### Ajouts — page Convoy 133 du site (fiche VF du 19/12)
