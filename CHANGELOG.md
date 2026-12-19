@@ -2,6 +2,18 @@
 
 Tous les changements notables de ce repo sont documentés ici. Format inspiré de [Keep a Changelog](https://keepachangelog.com/), versioning [SemVer](https://semver.org/).
 
+## [v1.4.39] — 2026-12-19
+
+### Ajouts — page Convoy 133 du site (fiche VF du 19/12)
+
+Extraits de `Convoy_133_VF.pdf` (fiche de l’équipe Mission Neptune, 19/12/2026), pour la page `/the-summit/convoy`.
+
+- `photos/summit/convoy/ola-kuznia.jpg`, `amine-lehna.jpg`, `anissa-maille.jpg`, `sean-russell.jpg` — portraits carrés 400×400 de l’équipe « Youth mobilisation and coordination », recadrés tels que dans la fiche.
+- `logos/partners/youth/earthecho-international.png` — EarthEcho International, fond transparent, 1800×534 (~36 Ko).
+- `logos/partners/youth/sustainable-ocean-alliance.png` — Sustainable Ocean Alliance, fond transparent, recadré, 1028×308 (~20 Ko).
+
+Les portraits des jeunes du convoi ne sont pas publiés ici tant que leur accord n’est pas confirmé.
+
 ## [v1.4.38] — 2026-12-18
 
 ### Ajouts — 3 nouveaux Mission Partners
