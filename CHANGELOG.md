@@ -2,6 +2,12 @@
 
 Tous les changements notables de ce repo sont documentés ici. Format inspiré de [Keep a Changelog](https://keepachangelog.com/), versioning [SemVer](https://semver.org/).
 
+## [v1.4.45] — 2026-12-20
+
+### Ajout — nouveau logo de la Fondation Jacques Rougerie
+
+- `logos/partners/knowledge/fondation-jacques-rougerie-2.png` — Fondation Jacques Rougerie, nouveau logo horizontal « Génération Espace Mer — Académie des Beaux-Arts » (remplace la mention « Institut de France »), noir sur fond blanc, recadré, 1600×561 (~45 Ko). Source : `Logo_FondationJR-Noir.jpg` (20/12). L’ancien `fondation-jacques-rougerie.png` reste en place pour les emails déjà envoyés.
+
 ## [v1.4.44] — 2026-12-19
 
 ### Ajout — RandomGood Foundation, co-lead de Convoy 133
