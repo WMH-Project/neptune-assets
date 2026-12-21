@@ -2,6 +2,12 @@
 
 Tous les changements notables de ce repo sont documentés ici. Format inspiré de [Keep a Changelog](https://keepachangelog.com/), versioning [SemVer](https://semver.org/).
 
+## [v1.4.47] — 2026-12-21
+
+### Ajout — bandeau logos du Neptune Summit v7 (net)
+
+- `photos/newsletter/neptune-summit-std-vip/neptune-summit-logos-v7.png` — même mise en page, mêmes tailles et mêmes intitulés que le v6 (1200×222, ~94 Ko), mais les neuf logos sont rendus depuis le bandeau vectoriel de la DA (`Bandeau logos 21_12 RVB.ai`, 21/12) au lieu d’être découpés dans une image : République française, Panama, Tuvalu, Mission Neptune, Packard, Bloomberg Philanthropies, AXA Foundation for Human Progress, RandomGood Foundation, University of Khorfakkan. Le bleu de Mission Neptune est celui du fichier de la DA. Le v6 reste en place pour les emails déjà envoyés.
+
 ## [v1.4.46] — 2026-12-21
 
 ### Ajouts — co-sponsors et partenaires stratégiques du Neptune Summit
