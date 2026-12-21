@@ -2,6 +2,20 @@
 
 Tous les changements notables de ce repo sont documentés ici. Format inspiré de [Keep a Changelog](https://keepachangelog.com/), versioning [SemVer](https://semver.org/).
 
+## [v1.4.46] — 2026-12-21
+
+### Ajouts — co-sponsors et partenaires stratégiques du Neptune Summit
+
+Extraits du bandeau `Bandeau logos 21_12 RVB.ai` (21/12/2026 ; l’original reste hors dépôt, dans `logos/partners/_sources/`, ignoré par git). Logos absents jusqu’ici du CDN, pour les emails et les pages du Summit.
+
+- `logos/partners/summit/gobierno-de-panama.png` — Gobierno de la República de Panamá, vectoriel rendu à 1200 dpi, fond blanc, recadré, 705×472 (~21 Ko).
+- `logos/partners/summit/government-of-tuvalu.png` — Government of Tuvalu, fond transparent, 242×90 (~26 Ko). **Basse définition** : c’est l’image intégrée telle quelle au bandeau ; à remplacer dès qu’une source plus grande arrive.
+- `logos/partners/summit/packard-foundation.png` — The David & Lucile Packard Foundation, vectoriel 1200 dpi, fond blanc, recadré, 719×961 (~21 Ko).
+- `logos/partners/summit/bloomberg-philanthropies.png` — Bloomberg Philanthropies, vectoriel 1200 dpi, fond blanc, recadré, 1163×363 (~12 Ko).
+- `logos/partners/summit/axa-foundation-for-human-progress.png` — AXA Foundation for Human Progress, vectoriel 1200 dpi, fond blanc, recadré, 1153×285 (~11 Ko).
+
+République française, Mission Neptune, RandomGood Foundation et University of Khorfakkan, aussi présents dans le bandeau, sont déjà publiés.
+
 ## [v1.4.45] — 2026-12-20
 
 ### Ajout — nouveau logo de la Fondation Jacques Rougerie
