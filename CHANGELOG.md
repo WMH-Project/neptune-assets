@@ -2,6 +2,12 @@
 
 Tous les changements notables de ce repo sont documentés ici. Format inspiré de [Keep a Changelog](https://keepachangelog.com/), versioning [SemVer](https://semver.org/).
 
+## [v1.4.49] — 2026-12-22
+
+### Ajout — vignette de la carte des partenaires
+
+- `photos/newsletter/wild-is-the-wind-2026/partners-map-2.jpg` — carte du 22/12/2026 (53 villes), 1200×600, ~64 Ko, pour l'aperçu de partage de `/partners-map`. L'ancienne `partners-map.jpg` reste en place pour les emails déjà envoyés.
+
 ## [v1.4.48] — 2026-12-22
 
 ### Ajouts — deux nouveaux partenaires (Daria, 22/12)
