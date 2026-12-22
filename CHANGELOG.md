@@ -2,6 +2,13 @@
 
 Tous les changements notables de ce repo sont documentés ici. Format inspiré de [Keep a Changelog](https://keepachangelog.com/), versioning [SemVer](https://semver.org/).
 
+## [v1.4.48] — 2026-12-22
+
+### Ajouts — deux nouveaux partenaires (Daria, 22/12)
+
+- `logos/partners/knowledge/the-ocean-foundation.png` — The Ocean Foundation (Mission Partners), fond blanc, recadré, 260×60 (~4 Ko). Petite source (`OceanFoundationLogo.png`, 270×148) : à remplacer sous un nouveau nom si une version plus grande arrive.
+- `logos/partners/global-ocean/global-centre-for-climate-mobility.png` — Global Centre for Climate Mobility, GCCM (Global Ocean Partners), fond blanc, recadré, 706×188 (~72 Ko). Source : `GCCM_logo.png`.
+
 ## [v1.4.47] — 2026-12-21
 
 ### Ajout — bandeau logos du Neptune Summit v7 (net)
