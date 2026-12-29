@@ -26,6 +26,13 @@ Les visuels de faune marine de la campagne Save the Date sont fournis par **Focu
 - **Réseaux sociaux** :
   `📸 © Prince Hussain Aga Khan / Focused On Nature`
 
+## Photographies — lieux du Neptune Summit
+
+| Fichier | Crédit |
+|---|---|
+| `photos/venues/ecosoc-chamber.jpg` | Auteur et droits à confirmer par Mission Neptune |
+| `photos/venues/neptune-hub-delegates-dining-room.jpg` | Image de synthèse fournie par Mission Neptune |
+
 ## Logos partenaires
 
 Tous les logos présents dans `logos/partners/` sont la propriété de leurs détenteurs respectifs. Ils sont utilisés avec autorisation dans le cadre exclusif de la communication Neptune Forum 2026. Aucune mention de crédit spécifique n'est requise lorsque le logo est apposé dans sa forme officielle et dans le contexte de la communication de l'événement.
