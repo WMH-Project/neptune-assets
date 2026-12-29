@@ -2,6 +2,21 @@
 
 Tous les changements notables de ce repo sont documentés ici. Format inspiré de [Keep a Changelog](https://keepachangelog.com/), versioning [SemVer](https://semver.org/).
 
+## [v1.4.50] — 2026-12-29
+
+### Ajouts — Save the Date des délégations du Neptune Summit
+
+Source : `Neptune_Summit_Save_the_Date.zip` (29/12) et le bandeau vectoriel de la DA du 21/12. Les logos du zip déjà publiés en meilleure définition (Panama, Tuvalu, Packard, Bloomberg, AXA, RandomGood, Mission Neptune) ne sont pas repris.
+
+- `logos/partners/summit/republique-francaise.png` — République française, logo officiel en vigueur, rendu du vectoriel, fond blanc, 600×525 (~19 Ko). Le zip contenait l’ancienne version (Marianne d’avant 2020), non reprise.
+- `logos/partners/summit/university-of-khorfakkan.png` — University of Khorfakkan, recadré, fond blanc, 600×600 (~219 Ko).
+- `logos/neptune-summit/neptune-summit-dates-en.png` — logo complet avec étoile de mer, signature et dates, fond transparent, pour fond clair (~209 Ko).
+- `logos/neptune-summit/starfish.png` — étoile de mer seule, fond transparent (~144 Ko).
+- `logos/neptune-summit/neptune-wordmark-navy.png` — mot NEPTUNE seul, bleu nuit, fond transparent (~9 Ko).
+- `photos/venues/neptune-hub-delegates-dining-room.jpg` — Neptune Hub, Delegates Dining Room (image de synthèse), 1600 px (~193 Ko).
+- `photos/venues/ecosoc-chamber.jpg` — salle de l’ECOSOC, 1600 px (~213 Ko). Crédit photo à confirmer.
+- `photos/newsletter/neptune-summit-std-delegations/` — visuels de l’email (`*-v1`, fond blanc, double définition), bannière du formulaire 1600×400 et image de partage 1200×630.
+
 ## [v1.4.49] — 2026-12-22
 
 ### Ajout — vignette de la carte des partenaires
